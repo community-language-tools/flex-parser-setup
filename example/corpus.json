@@ -1,0 +1,4203 @@
+{
+"texts": [
+{
+"title": "Text 1",
+"segs": [
+[
+[
+"W",
+"sina",
+"a-n-sina"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"sinanu",
+"a-v-sinanu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"miraki",
+"a-n-miraki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"sina",
+"a-v-sina"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"miraki",
+"a-n-miraki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"miranu",
+"a-v-miranu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"ruke",
+"a-v-ruke"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"sina",
+"a-n-sina"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"sinanu",
+"a-v-sinanu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"miraki",
+"a-n-miraki"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"helunu",
+"a-v-helunu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"sina",
+"a-n-sina"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-v-helu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"sinaki",
+"a-n-sinaki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helunu",
+"a-v-helunu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"helu",
+"a-v-helu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"sina",
+"a-n-sina"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"miranu",
+"a-v-miranu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"katoki",
+"a-n-katoki"
+],
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"kato",
+"a-n-kato"
+],
+[
+"W",
+"rukenu",
+"a-v-rukenu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"heluki",
+"a-n-heluki"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"sina",
+"a-v-sina"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"fánonu",
+"a-v-fánonu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"sina",
+"a-n-sina"
+],
+[
+"W",
+"rukenu",
+"a-v-rukenu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"sinaki",
+"a-n-sinaki"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"miranu",
+"a-v-miranu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"ruke",
+"a-v-ruke"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"kato",
+"a-n-kato"
+],
+[
+"W",
+"sina",
+"a-n-sina"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helunu",
+"a-v-helunu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meruki",
+"a-n-meruki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"kato",
+"a-n-kato"
+],
+[
+"W",
+"sina",
+"a-v-sina"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"fáno",
+"a-v-fáno"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"helunu",
+"a-v-helunu"
+],
+[
+"P",
+".",
+null
+]
+]
+]
+},
+{
+"title": "Text 2",
+"segs": [
+[
+[
+"W",
+"tingoki",
+"a-n-tingoki"
+],
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"sinanu",
+"a-v-sinanu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"tingoki",
+"a-n-tingoki"
+],
+[
+"W",
+"ruke",
+"a-v-ruke"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"kato",
+"a-n-kato"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"miranu",
+"a-v-miranu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"miranu",
+"a-v-miranu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"kato",
+"a-n-kato"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"rukenu",
+"a-v-rukenu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"fánonu",
+"a-v-fánonu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"mira",
+"a-v-mira"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"sinaki",
+"a-n-sinaki"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"miranu",
+"a-v-miranu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"sinaki",
+"a-n-sinaki"
+],
+[
+"W",
+"sinanu",
+"a-v-sinanu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"meruki",
+"a-n-meruki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"miranu",
+"a-v-miranu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"miraki",
+"a-n-miraki"
+],
+[
+"W",
+"helunu",
+"a-v-helunu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"kato",
+"a-n-kato"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"kato",
+"a-n-kato"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"sinanu",
+"a-v-sinanu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"sina",
+"a-v-sina"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"bömiki",
+"a-n-bömiki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"sina",
+"a-v-sina"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"katoki",
+"a-n-katoki"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"fáno",
+"a-v-fáno"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"miranu",
+"a-v-miranu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-v-helu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"kato",
+"a-n-kato"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"bömiki",
+"a-n-bömiki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"sina",
+"a-v-sina"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"dolʼaki",
+"a-n-dolʼaki"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-v-helu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"helu",
+"a-v-helu"
+],
+[
+"P",
+".",
+null
+]
+]
+]
+},
+{
+"title": "Text 3",
+"segs": [
+[
+[
+"W",
+"tingoki",
+"a-n-tingoki"
+],
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"sina",
+"a-v-sina"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"dolʼaki",
+"a-n-dolʼaki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"ruke",
+"a-v-ruke"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"helu",
+"a-v-helu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"bömiki",
+"a-n-bömiki"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"helu",
+"a-v-helu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"dolʼaki",
+"a-n-dolʼaki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"fánonu",
+"a-v-fánonu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"rukenu",
+"a-v-rukenu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"miranu",
+"a-v-miranu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meruki",
+"a-n-meruki"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"fánonu",
+"a-v-fánonu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"tingoki",
+"a-n-tingoki"
+],
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"sinanu",
+"a-v-sinanu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"sina",
+"a-n-sina"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"rukenu",
+"a-v-rukenu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"tingoki",
+"a-n-tingoki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"mira",
+"a-v-mira"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"fáno",
+"a-v-fáno"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"tingoki",
+"a-n-tingoki"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-v-helu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"meruki",
+"a-n-meruki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"fáno",
+"a-v-fáno"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"dolʼaki",
+"a-n-dolʼaki"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"miranu",
+"a-v-miranu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-v-helu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"sinaki",
+"a-n-sinaki"
+],
+[
+"W",
+"dolʼaki",
+"a-n-dolʼaki"
+],
+[
+"W",
+"fáno",
+"a-v-fáno"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"heluki",
+"a-n-heluki"
+],
+[
+"W",
+"ruke",
+"a-v-ruke"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"heluki",
+"a-n-heluki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"fánonu",
+"a-v-fánonu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"katoki",
+"a-n-katoki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"sinanu",
+"a-v-sinanu"
+],
+[
+"P",
+".",
+null
+]
+]
+]
+},
+{
+"title": "Text 4",
+"segs": [
+[
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"kato",
+"a-n-kato"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"kato",
+"a-n-kato"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-v-helu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"bömiki",
+"a-n-bömiki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"fánonu",
+"a-v-fánonu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"sina",
+"a-n-sina"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-v-helu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meruki",
+"a-n-meruki"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"sina",
+"a-v-sina"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"kato",
+"a-n-kato"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"miranu",
+"a-v-miranu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"sina",
+"a-n-sina"
+],
+[
+"W",
+"helunu",
+"a-v-helunu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"heluki",
+"a-n-heluki"
+],
+[
+"W",
+"sina",
+"a-n-sina"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"heluki",
+"a-n-heluki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-v-helu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"fánonu",
+"a-v-fánonu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"heluki",
+"a-n-heluki"
+],
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"sina",
+"a-v-sina"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"kato",
+"a-n-kato"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"sina",
+"a-n-sina"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-v-helu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"bömiki",
+"a-n-bömiki"
+],
+[
+"W",
+"meruki",
+"a-n-meruki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"fáno",
+"a-v-fáno"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"tingoki",
+"a-n-tingoki"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"mira",
+"a-v-mira"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"sina",
+"a-n-sina"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"sina",
+"a-v-sina"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"sinaki",
+"a-n-sinaki"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"dolʼaki",
+"a-n-dolʼaki"
+],
+[
+"W",
+"fánonu",
+"a-v-fánonu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"tingo",
+"a-n-tingo"
+],
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helunu",
+"a-v-helunu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"bömiki",
+"a-n-bömiki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"sinaki",
+"a-n-sinaki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"rukenu",
+"a-v-rukenu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meru",
+"a-n-meru"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"dolʼa",
+"a-n-dolʼa"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helunu",
+"a-v-helunu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"katoki",
+"a-n-katoki"
+],
+[
+"W",
+"sina",
+"a-n-sina"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"sinanu",
+"a-v-sinanu"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"sinaki",
+"a-n-sinaki"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"bömi",
+"a-n-bömi"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"kato",
+"a-n-kato"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"sina",
+"a-v-sina"
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"mira",
+"a-n-mira"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"lo",
+"a-dem-lo"
+],
+[
+"W",
+"helu",
+"a-n-helu"
+],
+[
+"W",
+"lo",
+"a-post-lo"
+],
+[
+"W",
+"heluki",
+"a-n-heluki"
+],
+[
+"W",
+"sevi",
+"a-adj-sevi"
+],
+[
+"W",
+"rukenu",
+"a-v-rukenu"
+],
+[
+"P",
+".",
+null
+]
+]
+]
+},
+{
+"title": "Text 5",
+"segs": [
+[
+[
+"W",
+"meru",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"bömi",
+null
+],
+[
+"W",
+"sevi",
+null
+],
+[
+"W",
+"helu",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"kato",
+null
+],
+[
+"W",
+"mira",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"dolʼa",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"sina",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"mira",
+null
+],
+[
+"W",
+"kato",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"tingo",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"ruke",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"tingoki",
+null
+],
+[
+"W",
+"sevi",
+null
+],
+[
+"W",
+"meru",
+null
+],
+[
+"W",
+"miranu",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"kato",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"miraki",
+null
+],
+[
+"W",
+"mira",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"dolʼa",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"dolʼaki",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"helunu",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"dolʼa",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"kato",
+null
+],
+[
+"W",
+"fáno",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"bömi",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"sina",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"helu",
+null
+],
+[
+"W",
+"sevi",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"fáno",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"helu",
+null
+],
+[
+"W",
+"helu",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"miraki",
+null
+],
+[
+"W",
+"sevi",
+null
+],
+[
+"W",
+"sina",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"katoki",
+null
+],
+[
+"W",
+"sevi",
+null
+],
+[
+"W",
+"meru",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"kato",
+null
+],
+[
+"W",
+"miranu",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"meru",
+null
+],
+[
+"W",
+"helu",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"bömi",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"miranu",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"sina",
+null
+],
+[
+"W",
+"sevi",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"heluki",
+null
+],
+[
+"W",
+"mira",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"dolʼa",
+null
+],
+[
+"W",
+"sevi",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"bömi",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"sina",
+null
+],
+[
+"W",
+"sevi",
+null
+],
+[
+"W",
+"sina",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"kato",
+null
+],
+[
+"W",
+"meru",
+null
+],
+[
+"W",
+"helunu",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"sina",
+null
+],
+[
+"W",
+"tingo",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"rukenu",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"sina",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"mira",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"mira",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"mira",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"katoki",
+null
+],
+[
+"W",
+"sevi",
+null
+],
+[
+"W",
+"sina",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"dolʼa",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"helu",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"heluki",
+null
+],
+[
+"W",
+"sevi",
+null
+],
+[
+"W",
+"heluki",
+null
+],
+[
+"W",
+"helu",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"bömi",
+null
+],
+[
+"W",
+"sevi",
+null
+],
+[
+"W",
+"helu",
+null
+],
+[
+"W",
+"mira",
+null
+],
+[
+"P",
+".",
+null
+]
+],
+[
+[
+"W",
+"katoki",
+null
+],
+[
+"W",
+"sevi",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"meru",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"kato",
+null
+],
+[
+"W",
+"lo",
+null
+],
+[
+"W",
+"fánonu",
+null
+],
+[
+"P",
+".",
+null
+]
+]
+]
+}
+],
+"analyses": {
+"a-n-sina": {
+"b": [
+{
+"m": "sina",
+"s": "n-5",
+"g": "water",
+"h": 0,
+"p": "n"
+}
+],
+"human": true
+},
+"a-dem-lo": {
+"b": [
+{
+"m": "lo",
+"s": "o-1",
+"g": "that",
+"h": 0,
+"p": "dem"
+}
+],
+"human": true
+},
+"a-n-meru": {
+"b": [
+{
+"m": "meru",
+"s": "n-1",
+"g": "house",
+"h": 0,
+"p": "n"
+}
+],
+"human": true
+},
+"a-adj-sevi": {
+"b": [
+{
+"m": "sevi",
+"s": "o-2",
+"g": "big",
+"h": 0,
+"p": "adj"
+}
+],
+"human": true
+},
+"a-v-sinanu": {
+"b": [
+{
+"m": "sina",
+"s": "v-0",
+"g": "see",
+"h": 0,
+"p": "v"
+},
+{
+"m": "nu",
+"s": "x-nu",
+"g": "PST",
+"h": 0,
+"p": "@MoInflAffMsa"
+}
+],
+"human": true
+},
+"a-n-miraki": {
+"b": [
+{
+"m": "mira",
+"s": "n-6",
+"g": "song",
+"h": 0,
+"p": "n"
+},
+{
+"m": "ki",
+"s": "x-ki",
+"g": "PL",
+"h": 0,
+"p": "@MoInflAffMsa"
+}
+],
+"human": true
+},
+"a-v-sina": {
+"b": [
+{
+"m": "sina",
+"s": "v-0",
+"g": "see",
+"h": 0,
+"p": "v"
+}
+],
+"human": true
+},
+"a-n-mira": {
+"b": [
+{
+"m": "mira",
+"s": "n-6",
+"g": "song",
+"h": 0,
+"p": "n"
+}
+],
+"human": true
+},
+"a-post-lo": {
+"b": [
+{
+"m": "lo",
+"s": "o-0",
+"g": "in",
+"h": 0,
+"p": "post"
+}
+],
+"human": true
+},
+"a-n-tingo": {
+"b": [
+{
+"m": "tingo",
+"s": "n-2",
+"g": "child",
+"h": 0,
+"p": "n"
+}
+],
+"human": true
+},
+"a-v-miranu": {
+"b": [
+{
+"m": "mira",
+"s": "v-1",
+"g": "sing",
+"h": 0,
+"p": "v"
+},
+{
+"m": "nu",
+"s": "x-nu",
+"g": "PST",
+"h": 0,
+"p": "@MoInflAffMsa"
+}
+],
+"human": true
+},
+"a-n-dolʼa": {
+"b": [
+{
+"m": "dolʼa",
+"s": "n-3",
+"g": "woman",
+"h": 0,
+"p": "n"
+}
+],
+"human": true
+},
+"a-n-helu": {
+"b": [
+{
+"m": "helu",
+"s": "n-7",
+"g": "rope",
+"h": 0,
+"p": "n"
+}
+],
+"human": true
+},
+"a-v-ruke": {
+"b": [
+{
+"m": "ruke",
+"s": "v-4",
+"g": "buy",
+"h": 0,
+"p": "v"
+}
+],
+"human": true
+},
+"a-n-bömi": {
+"b": [
+{
+"m": "bömi",
+"s": "n-4",
+"g": "field",
+"h": 0,
+"p": "n"
+}
+],
+"human": true
+},
+"a-v-helunu": {
+"b": [
+{
+"m": "helu",
+"s": "v-2",
+"g": "pull",
+"h": 0,
+"p": "v"
+},
+{
+"m": "nu",
+"s": "x-nu",
+"g": "PST",
+"h": 0,
+"p": "@MoInflAffMsa"
+}
+],
+"human": true
+},
+"a-v-helu": {
+"b": [
+{
+"m": "helu",
+"s": "v-2",
+"g": "pull",
+"h": 0,
+"p": "v"
+}
+],
+"human": true
+},
+"a-n-sinaki": {
+"b": [
+{
+"m": "sina",
+"s": "n-5",
+"g": "water",
+"h": 0,
+"p": "n"
+},
+{
+"m": "ki",
+"s": "x-ki",
+"g": "PL",
+"h": 0,
+"p": "@MoInflAffMsa"
+}
+],
+"human": true
+},
+"a-n-katoki": {
+"b": [
+{
+"m": "kato",
+"s": "n-0",
+"g": "dog",
+"h": 0,
+"p": "n"
+},
+{
+"m": "ki",
+"s": "x-ki",
+"g": "PL",
+"h": 0,
+"p": "@MoInflAffMsa"
+}
+],
+"human": true
+},
+"a-n-kato": {
+"b": [
+{
+"m": "kato",
+"s": "n-0",
+"g": "dog",
+"h": 0,
+"p": "n"
+}
+],
+"human": true
+},
+"a-v-rukenu": {
+"b": [
+{
+"m": "ruke",
+"s": "v-4",
+"g": "buy",
+"h": 0,
+"p": "v"
+},
+{
+"m": "nu",
+"s": "x-nu",
+"g": "PST",
+"h": 0,
+"p": "@MoInflAffMsa"
+}
+],
+"human": true
+},
+"a-n-heluki": {
+"b": [
+{
+"m": "helu",
+"s": "n-7",
+"g": "rope",
+"h": 0,
+"p": "n"
+},
+{
+"m": "ki",
+"s": "x-ki",
+"g": "PL",
+"h": 0,
+"p": "@MoInflAffMsa"
+}
+],
+"human": true
+},
+"a-v-fánonu": {
+"b": [
+{
+"m": "fáno",
+"s": "v-3",
+"g": "build",
+"h": 0,
+"p": "v"
+},
+{
+"m": "nu",
+"s": "x-nu",
+"g": "PST",
+"h": 0,
+"p": "@MoInflAffMsa"
+}
+],
+"human": true
+},
+"a-n-meruki": {
+"b": [
+{
+"m": "meru",
+"s": "n-1",
+"g": "house",
+"h": 0,
+"p": "n"
+},
+{
+"m": "ki",
+"s": "x-ki",
+"g": "PL",
+"h": 0,
+"p": "@MoInflAffMsa"
+}
+],
+"human": true
+},
+"a-v-fáno": {
+"b": [
+{
+"m": "fáno",
+"s": "v-3",
+"g": "build",
+"h": 0,
+"p": "v"
+}
+],
+"human": true
+},
+"a-n-tingoki": {
+"b": [
+{
+"m": "tingo",
+"s": "n-2",
+"g": "child",
+"h": 0,
+"p": "n"
+},
+{
+"m": "ki",
+"s": "x-ki",
+"g": "PL",
+"h": 0,
+"p": "@MoInflAffMsa"
+}
+],
+"human": true
+},
+"a-v-mira": {
+"b": [
+{
+"m": "mira",
+"s": "v-1",
+"g": "sing",
+"h": 0,
+"p": "v"
+}
+],
+"human": true
+},
+"a-n-bömiki": {
+"b": [
+{
+"m": "bömi",
+"s": "n-4",
+"g": "field",
+"h": 0,
+"p": "n"
+},
+{
+"m": "ki",
+"s": "x-ki",
+"g": "PL",
+"h": 0,
+"p": "@MoInflAffMsa"
+}
+],
+"human": true
+},
+"a-n-dolʼaki": {
+"b": [
+{
+"m": "dolʼa",
+"s": "n-3",
+"g": "woman",
+"h": 0,
+"p": "n"
+},
+{
+"m": "ki",
+"s": "x-ki",
+"g": "PL",
+"h": 0,
+"p": "@MoInflAffMsa"
+}
+],
+"human": true
+}
+},
+"wordforms": {
+"sina": [
+"a-n-sina",
+"a-v-sina"
+],
+"lo": [
+"a-dem-lo",
+"a-post-lo"
+],
+"meru": [
+"a-n-meru"
+],
+"sevi": [
+"a-adj-sevi"
+],
+"sinanu": [
+"a-v-sinanu"
+],
+"miraki": [
+"a-n-miraki"
+],
+"mira": [
+"a-n-mira",
+"a-v-mira"
+],
+"tingo": [
+"a-n-tingo"
+],
+"miranu": [
+"a-v-miranu"
+],
+"dolʼa": [
+"a-n-dolʼa"
+],
+"helu": [
+"a-n-helu",
+"a-v-helu"
+],
+"ruke": [
+"a-v-ruke"
+],
+"bömi": [
+"a-n-bömi"
+],
+"helunu": [
+"a-v-helunu"
+],
+"sinaki": [
+"a-n-sinaki"
+],
+"katoki": [
+"a-n-katoki"
+],
+"kato": [
+"a-n-kato"
+],
+"rukenu": [
+"a-v-rukenu"
+],
+"heluki": [
+"a-n-heluki"
+],
+"fánonu": [
+"a-v-fánonu"
+],
+"meruki": [
+"a-n-meruki"
+],
+"fáno": [
+"a-v-fáno"
+],
+"tingoki": [
+"a-n-tingoki"
+],
+"bömiki": [
+"a-n-bömiki"
+],
+"dolʼaki": [
+"a-n-dolʼaki"
+]
+},
+"lexicon": {
+"e-n-0": {
+"lex": "kato",
+"h": 0,
+"forms": [
+"kato"
+],
+"affix": false,
+"senses": [
+{
+"s": "n-0",
+"g": "dog",
+"p": "n"
+}
+]
+},
+"e-n-1": {
+"lex": "meru",
+"h": 0,
+"forms": [
+"meru"
+],
+"affix": false,
+"senses": [
+{
+"s": "n-1",
+"g": "house",
+"p": "n"
+}
+]
+},
+"e-n-2": {
+"lex": "tingo",
+"h": 0,
+"forms": [
+"tingo"
+],
+"affix": false,
+"senses": [
+{
+"s": "n-2",
+"g": "child",
+"p": "n"
+}
+]
+},
+"e-n-3": {
+"lex": "dolʼa",
+"h": 0,
+"forms": [
+"dolʼa"
+],
+"affix": false,
+"senses": [
+{
+"s": "n-3",
+"g": "woman",
+"p": "n"
+}
+]
+},
+"e-n-4": {
+"lex": "bömi",
+"h": 0,
+"forms": [
+"bömi"
+],
+"affix": false,
+"senses": [
+{
+"s": "n-4",
+"g": "field",
+"p": "n"
+}
+]
+},
+"e-n-5": {
+"lex": "sina",
+"h": 0,
+"forms": [
+"sina"
+],
+"affix": false,
+"senses": [
+{
+"s": "n-5",
+"g": "water",
+"p": "n"
+}
+]
+},
+"e-n-6": {
+"lex": "mira",
+"h": 0,
+"forms": [
+"mira"
+],
+"affix": false,
+"senses": [
+{
+"s": "n-6",
+"g": "song",
+"p": "n"
+}
+]
+},
+"e-n-7": {
+"lex": "helu",
+"h": 0,
+"forms": [
+"helu"
+],
+"affix": false,
+"senses": [
+{
+"s": "n-7",
+"g": "rope",
+"p": "n"
+}
+]
+},
+"e-v-0": {
+"lex": "sina",
+"h": 0,
+"forms": [
+"sina"
+],
+"affix": false,
+"senses": [
+{
+"s": "v-0",
+"g": "see",
+"p": "v"
+}
+]
+},
+"e-v-1": {
+"lex": "mira",
+"h": 0,
+"forms": [
+"mira"
+],
+"affix": false,
+"senses": [
+{
+"s": "v-1",
+"g": "sing",
+"p": "v"
+}
+]
+},
+"e-v-2": {
+"lex": "helu",
+"h": 0,
+"forms": [
+"helu"
+],
+"affix": false,
+"senses": [
+{
+"s": "v-2",
+"g": "pull",
+"p": "v"
+}
+]
+},
+"e-v-3": {
+"lex": "fáno",
+"h": 0,
+"forms": [
+"fáno"
+],
+"affix": false,
+"senses": [
+{
+"s": "v-3",
+"g": "build",
+"p": "v"
+}
+]
+},
+"e-v-4": {
+"lex": "ruke",
+"h": 0,
+"forms": [
+"ruke"
+],
+"affix": false,
+"senses": [
+{
+"s": "v-4",
+"g": "buy",
+"p": "v"
+}
+]
+},
+"e-o-0": {
+"lex": "lo",
+"h": 0,
+"forms": [
+"lo"
+],
+"affix": false,
+"senses": [
+{
+"s": "o-0",
+"g": "in",
+"p": "post"
+}
+]
+},
+"e-o-1": {
+"lex": "lo",
+"h": 0,
+"forms": [
+"lo"
+],
+"affix": false,
+"senses": [
+{
+"s": "o-1",
+"g": "that",
+"p": "dem"
+}
+]
+},
+"e-o-2": {
+"lex": "sevi",
+"h": 0,
+"forms": [
+"sevi"
+],
+"affix": false,
+"senses": [
+{
+"s": "o-2",
+"g": "big",
+"p": "adj"
+}
+]
+},
+"e-o-3": {
+"lex": "ti",
+"h": 0,
+"forms": [
+"ti"
+],
+"affix": false,
+"senses": [
+{
+"s": "o-3",
+"g": "and",
+"p": "conj"
+}
+]
+}
+}
+}

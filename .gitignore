@@ -1,0 +1,15 @@
+# Your own language work. It never belongs in this repository.
+my-project/
+
+# FLEx data
+*.fwdata
+*.fwbackup
+*.flextext
+*.lift
+
+# Python and editors
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.claude/

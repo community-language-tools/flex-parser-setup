@@ -1,0 +1,4 @@
+interface:
+  display_name: "HermitCrab Setup Guide"
+  short_description: "Step-by-step coaching for HermitCrab parser setup in FLEx"
+  default_prompt: "Use $hermitcrab-setup-guide to lead me step by step through setting up the HermitCrab parser in my FLEx project, based on my language's grammar and glossed texts."

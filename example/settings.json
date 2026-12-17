@@ -1,0 +1,6 @@
+{
+ "_note": "Optional. Without a settings file the tool uses the categories exactly as they are in FLEx.",
+ "word_classes": {"adj": "MOD", "dem": "MOD"},
+ "affix_labels": [],
+ "margin": 2.0
+}

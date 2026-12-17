@@ -1,0 +1,4 @@
+interface:
+  display_name: "FLEx Parser Specialist Linguist"
+  short_description: "Research-backed FLEx grammar and interlinear analysis"
+  default_prompt: "Use $flex-parser-linguist to develop an evidence-based FLEx parser and sourced interlinear story pilot for my language and project."
