@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## First public version, 2026-12-18
 
 ### Added
 

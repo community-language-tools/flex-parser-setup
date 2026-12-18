@@ -15,10 +15,6 @@ If you have a GitHub account, you can create an issue under **Issues > New issue
 
 You do not need permission to adapt this material. **Fork** creates your own copy of the repository, which you can correct, translate or extend. The MIT licence only asks that you keep the copyright and licence notice.
 
-## Proposing a change
-
-You may submit a change as a pull request, but it may not be reviewed or adopted. If you need the change yourself, use your own copy. Contributions are published under the [MIT licence](LICENSE).
-
 ---
 
 # Utilisation et contributions
@@ -37,7 +33,3 @@ Si vous avez un compte GitHub, vous pouvez ouvrir un ticket via **Issues > New i
 ## Créer votre propre version
 
 Vous n'avez besoin d'aucune autorisation pour adapter ces ressources. **Fork** crée votre propre copie du dépôt, que vous pouvez corriger, traduire ou compléter. La licence MIT demande seulement de conserver les mentions de droit d'auteur et de licence.
-
-## Proposer une modification
-
-Vous pouvez soumettre une modification par *pull request*, mais elle ne sera pas nécessairement examinée ni retenue. Si vous avez besoin de cette modification, utilisez votre propre copie. Les contributions sont publiées sous la [licence MIT](LICENSE).
