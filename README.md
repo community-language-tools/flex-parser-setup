@@ -1,8 +1,13 @@
 # FLEx Parser Setup
 
+English | [Français](README.fr.md)
+
 A step-by-step process for setting up the automatic parser in SIL FieldWorks Language Explorer (FLEx), together with an AI agent.
 
 You know the language and make every linguistic decision. The agent knows the technical side of the parser: it reads your grammar and texts, explains each step, prepares the changes, tests them on a copy of your project and keeps a record.
+
+> [!NOTE]
+> These help texts were generated with AI and may contain errors. You are free to use this material as it is. This project is not actively maintained; updates, if any, will be sporadic.
 
 ## Is this for you?
 
@@ -11,11 +16,21 @@ You need all of these before you start:
 - a FLEx project for your language, on Windows;
 - **a grammar description** that the agent can read, published or not;
 - **a corpus with analysis**: texts glossed morpheme by morpheme, preferably already in FLEx;
-- a paid Claude plan that includes Claude Code.
+- a (paid) AI subscription; so far tested only with Claude Code.
 
 Without a grammar description or an analysed corpus, this process is not the right starting point. The agent checks both first and tells you what is missing: see the [entry check](docs/entry-check.md).
 
 You do not need to know how to program, and you do not need experience with AI agents.
+
+## Documentation
+
+| Page | Content |
+|---|---|
+| [What the parser does](docs/what-the-parser-does.md) | How it works, how to read the results, limits |
+| [A worked example](docs/worked-example.md) | From description to tested grammar |
+| [The thirteen steps](docs/setup-steps.md) | Content of each step and decisions for the linguist |
+| [Working with the agent](docs/working-with-the-agent.md) | Division of work, example of an exchange |
+| [Terminology](docs/terminology.md) | From linguistic concepts to FLEx and HermitCrab |
 
 ## What you get
 
@@ -58,15 +73,17 @@ Every claim on this page has a line in the [verification matrix](docs/verificati
 
 | Folder | What it is |
 |---|---|
-| [docs/](docs/) | Installation, entry check, safety, context layer, links, verification |
+| [docs/](docs/) | Explanation in English and French, installation, entry check, safety, context layer, links, verification |
 | [templates/](templates/) | Empty forms that the agent copies to `my-project/` |
 | [.agents/skills/](.agents/skills/) | The instructions for the agent: a linguist and a HermitCrab guide |
 | [tools/context_layer/](tools/context_layer/) | The context layer |
 | [example/](example/) | An invented language to try the context layer |
 
-## Help and improvements
+## Use and maintenance
 
-Something unclear or not working? Open an issue on GitHub. Do not paste unpublished language data or personal information in an issue: everyone can read it.
+This project is not actively maintained. It is provided as is, under the [MIT licence](LICENSE). The help texts were generated with AI and may contain errors, so check anything important against your own sources and the FLEx documentation.
+
+Improvements may be made from time to time, but reports and proposals may go unanswered: see [CONTRIBUTING](CONTRIBUTING.md). Any changes are listed in the [CHANGELOG](CHANGELOG.md).
 
 ## Licence
 

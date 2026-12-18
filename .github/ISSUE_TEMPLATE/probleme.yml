@@ -1,0 +1,45 @@
+name: Problème ou correction (français)
+description: Problèmes techniques, passages peu clairs et corrections linguistiques.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tout ce que vous soumettez ici est public. Les signalements peuvent rester sans réponse, et aucune correction n'est promise.
+
+        Merci de n'inclure ni données linguistiques non publiées, ni noms, ni adresses électroniques, y compris dans les captures d'écran. Un exemple construit suffit d'ordinaire.
+  - type: dropdown
+    id: subject
+    attributes:
+      label: Sujet
+      options:
+        - Documentation
+        - Correction linguistique
+        - Installation
+        - Comportement de l'agent
+        - Couche contextuelle
+        - Autre
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Page ou étape
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Pour un problème technique, l'action, le résultat attendu et le résultat obtenu.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions, si elles sont connues
+      description: FLEx, Claude Code et FLExTools MCP.
+  - type: checkboxes
+    id: confidentiality
+    attributes:
+      label: Confidentialité
+      options:
+        - label: Ce signalement ne contient ni données linguistiques non publiées, ni noms, ni adresses électroniques.
+          required: true

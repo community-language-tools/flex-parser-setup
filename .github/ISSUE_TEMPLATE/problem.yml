@@ -1,0 +1,45 @@
+name: Problem or correction (English)
+description: Technical problems, unclear passages and linguistic corrections.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everything you submit here is public. Reports may go unanswered, and corrections are not promised.
+
+        Please do not include unpublished language data, names or e-mail addresses, also not in screenshots. A constructed example is usually sufficient.
+  - type: dropdown
+    id: subject
+    attributes:
+      label: Subject
+      options:
+        - Documentation
+        - Linguistic correction
+        - Installation
+        - Behaviour of the agent
+        - Context layer
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Page or step
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: For a technical problem, the action, the expected result and the actual result.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions, if known
+      description: FLEx, Claude Code and FLExTools MCP.
+  - type: checkboxes
+    id: confidentiality
+    attributes:
+      label: Confidentiality
+      options:
+        - label: This report contains no unpublished language data, names or e-mail addresses.
+          required: true
