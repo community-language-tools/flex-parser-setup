@@ -28,7 +28,7 @@ body:
     id: description
     attributes:
       label: Description
-      description: Pour un problème technique, l'action, le résultat attendu et le résultat obtenu.
+      description: Pour un problème technique, indiquez l'action effectuée, le résultat attendu et le résultat obtenu.
     validations:
       required: true
   - type: input

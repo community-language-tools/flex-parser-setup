@@ -47,7 +47,7 @@ The FLEx parsers analyse each word form in isolation. Syntactic context plays no
 
 *sina* is 'water' or 'see', and *lo* is a demonstrative or a postposition. The parser returns both analyses each time.
 
-The [context layer](context-layer.md), a separate tool in this repository, ranks such candidates on the basis of neighbouring words in texts that have already been analysed. In this sentence it identified both instances of *sina* correctly, with high confidence. For the second *lo* it proposed the demonstrative, incorrectly, with low confidence. Its output is a ranked proposal for review, not a decision.
+The [context layer](context-layer.md), a separate tool in this repository, ranks such candidates on the basis of neighbouring words in texts that have already been analysed. In this sentence it ranked the correct analysis first for both instances of *sina*, with high confidence. For the second *lo* it proposed the demonstrative, incorrectly, with low confidence. Its output is a ranked proposal for review, not a decision.
 
 ## Scope
 

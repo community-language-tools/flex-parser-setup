@@ -16,7 +16,7 @@ You need all of these before you start:
 - a FLEx project for your language, on Windows;
 - **a grammar description** that the agent can read, published or not;
 - **a corpus with analysis**: texts glossed morpheme by morpheme, preferably already in FLEx;
-- a (paid) AI subscription; so far tested only with Claude Code.
+- a (paid) AI subscription. So far, the process has been tested only with Claude Code.
 
 Without a grammar description or an analysed corpus, this process is not the right starting point. The agent checks both first and tells you what is missing: see the [entry check](docs/entry-check.md).
 

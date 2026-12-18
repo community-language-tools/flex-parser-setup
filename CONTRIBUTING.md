@@ -28,7 +28,7 @@ You may submit a change as a pull request, but it may not be reviewed or adopted
 
 ## Signaler un problème
 
-Si vous avez un compte GitHub, vous pouvez ouvrir un ticket via **Issues > New issue**, en français ou en anglais. Tout ce qui est déposé dans le suivi des tickets est public. Merci de ne pas y inclure :
+Si vous avez un compte GitHub, vous pouvez ouvrir un ticket via **Issues > New issue**, en français ou en anglais. Tout ce que vous soumettez via le système de suivi des tickets est public. Merci de ne pas y inclure :
 
 - de données linguistiques non publiées, comme des textes, des listes de mots ou des projets FLEx ;
 - de noms, d'adresses électroniques ou d'informations personnelles de locuteurs et de collègues, y compris dans les captures d'écran ;
@@ -36,7 +36,7 @@ Si vous avez un compte GitHub, vous pouvez ouvrir un ticket via **Issues > New i
 
 ## Créer votre propre version
 
-Vous n'avez besoin d'aucune autorisation pour adapter ce matériel. **Fork** crée votre propre copie du dépôt, que vous pouvez corriger, traduire ou compléter. La licence MIT demande seulement de conserver la mention de droit d'auteur et de licence.
+Vous n'avez besoin d'aucune autorisation pour adapter ces ressources. **Fork** crée votre propre copie du dépôt, que vous pouvez corriger, traduire ou compléter. La licence MIT demande seulement de conserver les mentions de droit d'auteur et de licence.
 
 ## Proposer une modification
 

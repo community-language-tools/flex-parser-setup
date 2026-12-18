@@ -42,7 +42,7 @@ What this repository claims, and what was checked. "Not verified" means exactly 
 | The context layer gives the stated result for the sample sentence | Verified | 17 Dec: Text 5, sentence 13 of the sample language |
 | The description of the parser is correct | Compared with the manual | 17 Dec: compared with *A Conceptual Introduction to Morphological Parsing* (SIL workshop material, not published). Not yet read by a parser specialist |
 | The French menu names are correct | Verified in the program files | 17 Dec: taken from the French interface of FLEx 9.2.11 |
-| The French text is idiomatic | **Not verified** | Not yet read by a French-speaking linguist |
+| The French text is idiomatic | **Not verified by a person** | 18 Dec: editorial review by an AI agent (Codex) against the English; its 77 findings were applied or adapted. Not yet read by a French-speaking linguist |
 | The pages serve linguists without a technical background | **Not verified** | To be read by a colleague before publication |
 
 ## Installation
